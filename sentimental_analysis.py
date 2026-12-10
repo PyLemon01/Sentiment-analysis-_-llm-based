@@ -15,6 +15,31 @@ class Analyzer:
             {
                 'role': 'system',
                 'content': ' Classify the sentiment of the text as positive, negative or neutral'
+            },
+            {
+                'role': 'user',
+                'content' : "I absolutely loved this restaurant"
+
+            },
+            {
+                'role': 'assistant',
+                'content' : "positive"
+            },
+            {
+                'role': 'user',
+                'content' : 'The waiting time is way too long'
+            },
+            {
+                'role': 'assistant',
+                'content' : "negative"
+            },
+            {
+                'role': 'user',
+                'content' : 'The experience was average,nothing new'
+            },
+            {
+                'role': 'assistant',
+                'content' : "neutral"
             }
         ]
 
